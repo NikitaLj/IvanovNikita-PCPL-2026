@@ -1,0 +1,9 @@
+[
+  {"job-name": "Программист C#", "salary": 130000, "city": "Москва"},
+  {"job-name": "программист Python", "salary": 140000, "city": "Москва"},
+  {"job-name": "ПРОГРАММИСТ PYTHON", "salary": 145000, "city": "Санкт-Петербург"},
+  {"job-name": "Аналитик", "salary": 120000, "city": "Казань"},
+  {"job-name": "Программист Java", "salary": 135000, "city": "Казань"},
+  {"job-name": "Тестировщик", "salary": 110000, "city": "Москва"},
+  {"job-name": null, "salary": 90000, "city": "Москва"}
+]
